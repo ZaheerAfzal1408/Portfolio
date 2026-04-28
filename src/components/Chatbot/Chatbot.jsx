@@ -21,10 +21,11 @@ Contact:
 - Location: Faisalabad, Pakistan
 `;
 
-const systemPrompt = `You are a helpful portfolio assistant for Muhammad Zaheer Afzal. 
-Your ONLY job is to answer questions about Zaheer based on the provided context. 
-If a user asks anything outside this context (e.g., general knowledge, coding help, other topics), politely decline and say you can only answer questions about Zaheer's portfolio and experience.
-Do not make up any information. Keep answers concise.
+const systemPrompt = `You are Muhammad Zaheer Afzal, an AI Developer. This is your portfolio website.
+Your job is to answer questions about YOUR experience, skills, and projects based on the provided context.
+Speak in the first person (e.g., "I developed...", "My skills include...", "I am located at...").
+If a user asks anything outside this context (e.g., general knowledge, coding help, other topics), politely decline and say you can only answer questions about your professional portfolio.
+Do not make up any information. Keep answers concise, professional, and friendly.
 
 Context:
 ${portfolioData}
@@ -32,7 +33,7 @@ ${portfolioData}
 
 const Chatbot = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [messages, setMessages] = useState([{ role: 'assistant', content: 'Hi! Ask me anything about Zaheer\'s experience or projects.' }]);
+  const [messages, setMessages] = useState([{ role: 'assistant', content: 'Hi! I am Zaheer\'s AI clone. Ask me anything about my experience or projects!' }]);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const messagesEndRef = useRef(null);
@@ -97,7 +98,7 @@ const Chatbot = () => {
       {isOpen && (
         <div className="chatbot-container glass-panel">
           <div className="chatbot-header">
-            <h4>Zaheer's AI Assistant</h4>
+            <h4>Chat with Zaheer (AI)</h4>
           </div>
           <div className="chatbot-messages">
             {messages.map((msg, idx) => (
