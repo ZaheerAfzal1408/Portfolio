@@ -33,14 +33,14 @@ const Contact = () => {
       console.log("Error", data);
       setResult(data.message);
     }
-    
+
     setTimeout(() => setResult(""), 5000);
   };
   return (
     <section className="contact section-padding" id="contact">
       <div className="container">
         <h2 className="section-title">Get In Touch</h2>
-        
+
         <div className="contact-content">
           <div className="contact-info">
             <div className="info-card glass-panel">
@@ -50,7 +50,7 @@ const Contact = () => {
                 <a href="mailto:muhammadzaheerafzal004@gmail.com">muhammadzaheerafzal004@gmail.com</a>
               </div>
             </div>
-            
+
             <div className="info-card glass-panel">
               <Phone className="info-icon" />
               <div>
@@ -58,7 +58,7 @@ const Contact = () => {
                 <a href="tel:+923442780076">+92 344 2780076</a>
               </div>
             </div>
-            
+
             <div className="info-card glass-panel">
               <MapPin className="info-icon" />
               <div>
@@ -71,11 +71,11 @@ const Contact = () => {
           <form className="contact-form glass-panel" onSubmit={onSubmit}>
             <div className="form-group">
               <label htmlFor="name">Name</label>
-              <input type="text" id="name" name="name" placeholder="John Doe" required />
+              <input type="text" id="name" name="name" placeholder="Ali Ahmed" required />
             </div>
             <div className="form-group">
               <label htmlFor="email">Email</label>
-              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              <input type="email" id="email" name="email" placeholder="aliahmad123@example.com" required />
             </div>
             <div className="form-group">
               <label htmlFor="message">Message</label>
@@ -88,7 +88,7 @@ const Contact = () => {
           </form>
         </div>
       </div>
-      
+
       <footer className="footer">
         <div className="container">
           <p>&copy; {new Date().getFullYear()} Muhammad Zaheer Afzal. All rights reserved.</p>
