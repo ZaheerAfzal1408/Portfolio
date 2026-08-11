@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail } from 'lucide-react';
+import { Mail, Download } from 'lucide-react';
 import './Hero.css';
 import profileImg from '../../assets/picture.png';
 
@@ -12,11 +12,14 @@ const Hero = () => {
           <h1 className="hero-name">
             <span className="gradient-text animated-name">Zaheer Afzal</span>
           </h1>
-          <h1 className="hero-role">AI Developer</h1>
+          <h1 className="hero-role">AI Engineer</h1>
           
           <div className="hero-cta">
             <a href="#contact" className="btn btn-primary">
               Contact
+            </a>
+            <a href="/Zaheer_Afzal_CV.pdf" download className="btn btn-secondary">
+              Resume <Download size={18} />
             </a>
           </div>
 

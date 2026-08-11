@@ -33,6 +33,7 @@ const Skills = () => {
                 <li>LSTM Autoencoders</li>
                 <li>LangGraph (Multi-Agent Systems)</li>
                 <li>NLP & RAG Systems</li>
+                <li>OpenAI APIs & Prompt Engineering</li>
               </ul>
             </div>
           </div>
@@ -44,7 +45,7 @@ const Skills = () => {
                 <h3>Databases & Cloud</h3>
               </div>
               <ul className="skill-list">
-                <li>MongoDB</li>
+                <li>Pinecone (Vector DB)</li>
                 <li>PostgreSQL</li>
                 <li>Supabase</li>
               </ul>
@@ -58,6 +59,8 @@ const Skills = () => {
               <ul className="skill-list">
                 <li>n8n (Workflow Automation)</li>
                 <li>IoT Sensor Data Processing</li>
+                <li>HuggingFace</li>
+                <li>GitHub</li>
               </ul>
             </div>
           </div>

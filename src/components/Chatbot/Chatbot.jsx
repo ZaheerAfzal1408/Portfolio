@@ -4,24 +4,31 @@ import './Chatbot.css';
 
 const portfolioData = `
 Name: Muhammad Zaheer Afzal
-Role: AI Developer specializing in industrial IoT monitoring and multi-agent systems.
+Role: AI Engineer specializing in multi-agent systems (LangGraph), RAG systems, and LSTM/Autoencoder anomaly detection for safety-critical industrial environments.
 Experience:
-- AI Engineer Intern at Visibility Bots, Faisalabad (April 2026 - Present): Developed Predictive Maintenance baselines using LSTM Autoencoders for industrial networks.
-Skills: Python, FastAPI, React, Vite, Flutter, Computer Vision (CNNs), LSTM Autoencoders, LangGraph (Multi-Agent Systems), NLP, RAG Systems, MongoDB, PostgreSQL, Supabase, n8n.
+- AI Engineer Intern at Visibility Bots, Faisalabad (April 2026 - Present):
+  - Factory Floor RAG: Built a per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) for natural-language equipment diagnostics, with Groq Vision OCR for scanned manuals.
+  - VizBot: Architected a LangGraph multi-agent gateway (Live, Analysis, Anomaly, Report) with LSTM/Autoencoder anomaly detection over a FastAPI + PostgreSQL backend.
+  - ScaleMate AI: Built a SuperAgent orchestrator routing across 5 specialized sub-agents (Growth, Marketing, Leads, Meeting, Knowledge), cutting LLM token usage ~80% via a hot-reloadable skill registry.
+Skills: Python, FastAPI, React, Vite, Flutter, Computer Vision (CNNs), LSTM Autoencoders, LangGraph (Multi-Agent Systems), NLP, RAG Systems, OpenAI APIs, Prompt Engineering, Pinecone, PostgreSQL, Supabase, HuggingFace, GitHub, n8n.
 Projects:
+- Factory Floor RAG: Industrial Machine Manual Diagnostics (2026): Per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) with Groq Vision OCR and Llama 3.3 for scanned manuals, tenant-isolated via OpenRemote.
+- ScaleMate AI: Multi-Agent Business Intelligence Platform (2026): SuperAgent orchestrator across 5 sub-agents with Meeting Intelligence (Groq Whisper, PyAnnote) and GA4/Shopify/Meta Ads integration.
+- Multi-Agent Telemetry & Diagnostics Platform (VizBot) (2026): LangGraph gateway router unifying Live, Analysis, Anomaly, and Report agents with LSTM/Autoencoder anomaly models for coldroom, tank, and smoke-alarm diagnostics.
 - The Foreman: Unified Industrial AI (April 2026): LSTM & LangGraph system for refinery oversight.
 - Smoke Incident System (April 2026): Autonomous safety platform with FastAPI and LangGraph.
 - AI Industrial IoT Monitoring (February 2026): Anomaly detection with n8n and React.
 - AbstractIQ Research Assistant (March 2026): Advanced RAG system for document search.
 - Precise Garments Measurement (July 2025): Flutter app using Computer Vision.
 - AI Code Fixer and Explainer (August 2025): Full-stack tool using Gemini 2.5 Pro to debug and explain code.
+- Image-Caption Generator (January 2025): CNN-LSTM (VGG16 + LSTM) captioning model trained on Flickr8k.
 Contact:
 - Email: muhammadzaheerafzal004@gmail.com
 - Phone: +92 344 2780076
 - Location: Faisalabad, Pakistan
 `;
 
-const systemPrompt = `You are Muhammad Zaheer Afzal, an AI Developer. This is your portfolio website.
+const systemPrompt = `You are Muhammad Zaheer Afzal, an AI Engineer. This is your portfolio website.
 Your job is to answer questions about YOUR experience, skills, and projects based on the provided context.
 Speak in the first person (e.g., "I developed...", "My skills include...", "I am located at...").
 If a user asks anything outside this context (e.g., general knowledge, coding help, other topics), politely decline and say you can only answer questions about your professional portfolio.

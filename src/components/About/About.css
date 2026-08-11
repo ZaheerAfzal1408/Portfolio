@@ -100,6 +100,38 @@
   margin-top: 0.5rem;
 }
 
+.timeline-highlights {
+  list-style: none;
+  margin: 0.5rem 0 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.timeline-highlights li {
+  position: relative;
+  padding-left: 1rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.timeline-highlights li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent-color);
+}
+
+.timeline-highlights li strong {
+  color: var(--text-primary);
+}
+
 @media (max-width: 768px) {
   .section-padding {
     padding: 4rem 0;

@@ -57,6 +57,38 @@
   flex-grow: 1;
 }
 
+.project-agents {
+  margin-bottom: 1.25rem;
+}
+
+.agents-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.agent-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.agent-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  background: var(--accent-color);
+  color: #fff;
+}
+
 .project-tags {
   display: flex;
   flex-wrap: wrap;

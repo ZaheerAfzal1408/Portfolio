@@ -1,8 +1,28 @@
 import React from 'react';
-import { ExternalLink, Code } from 'lucide-react';
+import { ExternalLink, Code, Bot } from 'lucide-react';
 import './Projects.css';
 
 const projectsData = [
+  {
+    title: "ScaleMate AI: Multi-Agent Business Intelligence Platform",
+    date: "August 2026",
+    description: "Executive SuperAgent orchestrator (FastAPI, intent-classification state graph) that routes queries across specialized sub-agents and integrates their outputs into a single response. Integrates GA4, Shopify, and Meta Ads, a Groq Whisper + PyAnnote Meeting Intelligence agent, and a hot-reloadable skill registry that cut LLM token usage per ingestion by ~80%.",
+    tags: ["LangGraph", "RAG", "Multi-Agent System", "FastAPI", "Pinecone"],
+    agents: ["Growth", "Marketing", "Leads", "Meeting", "Knowledge"],
+  },
+  {
+    title: "Multi-Agent Telemetry & Diagnostics Platform (VizBot)",
+    date: "June 2026",
+    description: "Architected a LangGraph gateway router (rule-based + LLM intent classification, session-scoped context caching) unifying diagnostic agents as FastAPI sub-applications over a PostgreSQL backend. Built LSTM and Autoencoder anomaly models for coldroom, tank, and smoke-alarm diagnostics, plus NL-to-SQL domain agents sharing a centralized skill-loader and scheduled PDF/Excel reporting.",
+    tags: ["LangGraph", "LSTM", "Autoencoder", "FastAPI", "PostgreSQL"],
+    agents: ["Live", "Analysis", "Anomaly", "Report"],
+  },
+  {
+    title: "Factory Floor RAG: Industrial Machine Manual Diagnostics",
+    date: "July 2026",
+    description: "Built a per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) enabling technicians to query maintenance procedures and fault diagnostics in natural language across multiple pieces of equipment. Implemented adaptive Groq Vision OCR for scanned manual pages and automated maintenance checklist/safety-warning extraction using Llama 3.3, with OpenRemote tenant-isolated equipment access.",
+    tags: ["RAG", "Pinecone", "Hybrid Search", "FlashRank", "OCR"],
+  },
   {
     title: "The Foreman: Unified Industrial AI",
     date: "April 2026",
@@ -44,6 +64,12 @@ const projectsData = [
     description: "An AI-powered tool designed to automatically analyze, debug, and explain programming code to assist developers.",
     tags: ["AI", "LLM", "Code Analysis"],
     github: "https://github.com/ZaheerAfzal1408/AICode-Fixer-and-Explainer"
+  },
+  {
+    title: "Image-Caption Generator",
+    date: "January 2025",
+    description: "Built an image caption generator using a CNN-LSTM architecture, combining VGG16 for image feature extraction and LSTM for text generation. Trained on the Flickr8k dataset to produce accurate, descriptive captions.",
+    tags: ["CNN-LSTM", "Computer Vision", "VGG16"],
   }
 ];
 
@@ -60,25 +86,41 @@ const Projects = () => {
                 <span className="project-date">{project.date}</span>
                 <h3 className="project-title">{project.title}</h3>
                 <p className="project-desc">{project.description}</p>
-                
+
+                {project.agents && (
+                  <div className="project-agents">
+                    <span className="agents-label">Agents</span>
+                    <div className="agent-badges">
+                      {project.agents.map((agent, agentIndex) => (
+                        <span className="agent-badge" key={agentIndex}>
+                          <Bot size={12} />
+                          {agent}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
                 <div className="project-tags">
                   {project.tags.map((tag, tagIndex) => (
                     <span className="tag" key={tagIndex}>{tag}</span>
                   ))}
                 </div>
               </div>
-              <div className="project-actions">
-                {project.github && (
-                  <a href={project.github} target="_blank" rel="noreferrer" className="icon-link" aria-label="Source Code">
-                    <Code size={20} />
-                  </a>
-                )}
-                {project.live && (
-                  <a href={project.live} target="_blank" rel="noreferrer" className="icon-link" aria-label="Live Demo">
-                    <ExternalLink size={20} />
-                  </a>
-                )}
-              </div>
+              {(project.github || project.live) && (
+                <div className="project-actions">
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noreferrer" className="icon-link" aria-label="Source Code">
+                      <Code size={20} />
+                    </a>
+                  )}
+                  {project.live && (
+                    <a href={project.live} target="_blank" rel="noreferrer" className="icon-link" aria-label="Live Demo">
+                      <ExternalLink size={20} />
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           ))}
         </div>
