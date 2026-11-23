@@ -4,22 +4,22 @@ import './Chatbot.css';
 
 const portfolioData = `
 Name: Muhammad Zaheer Afzal
-Role: AI Engineer specializing in multi-agent systems (LangGraph), RAG systems, and LSTM/Autoencoder anomaly detection for safety-critical industrial environments.
+Role: AI Engineer focused on multi-agent systems, RAG, and LLM applications, with experience in real-time IoT diagnostics, anomaly detection, and LangGraph-orchestrated business intelligence platforms for e-commerce growth and marketing optimization.
 Experience:
-- AI Engineer Intern at Visibility Bots, Faisalabad (April 2026 - Present):
-  - Factory Floor RAG: Built a per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) for natural-language equipment diagnostics, with Groq Vision OCR for scanned manuals.
-  - VizBot: Architected a LangGraph multi-agent gateway (Live, Analysis, Anomaly, Report) with LSTM/Autoencoder anomaly detection over a FastAPI + PostgreSQL backend.
-  - ScaleMate AI: Built a SuperAgent orchestrator routing across 5 specialized sub-agents (Growth, Marketing, Leads, Meeting, Knowledge), cutting LLM token usage ~80% via a hot-reloadable skill registry.
-Skills: Python, FastAPI, React, Vite, Flutter, Computer Vision (CNNs), LSTM Autoencoders, LangGraph (Multi-Agent Systems), NLP, RAG Systems, OpenAI APIs, Prompt Engineering, Pinecone, PostgreSQL, Supabase, HuggingFace, GitHub, n8n.
+- AI Engineer at Visibility Bots, Faisalabad (March 2026 - Present; AI Engineer Intern March - August 2026, AI Engineer since August 2026):
+  - Factory Floor RAG: Built a per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) for natural-language equipment diagnostics, with vision-based OCR for scanned manuals and Llama 3.3 checklist/safety-warning extraction.
+  - VizBot: Architected a LangGraph gateway router (Live, Analysis, Anomaly, Report agents) with LSTM/Autoencoder anomaly detection over a FastAPI + OpenRemote/PostgreSQL backend, plus four NL-to-SQL domain agents and automated PDF/Excel reporting.
+  - AIVAgrowth: Architected a multi-tenant platform of 10+ AI agents (Next.js, Prisma, FastAPI, MongoDB) behind a LangGraph SuperAgent gateway, exposed to LLM assistants through an MCP server with per-tenant access and rate limits.
+Skills: Python, FastAPI, REST APIs, Next.js, React, Flutter, Computer Vision, NLP, Anomaly Detection, LSTM Autoencoders, CNN-LSTM, LangGraph, LangChain, RAG, Multi-Agent Systems, LLMs, Groq, Prompt Engineering, PostgreSQL, MongoDB, Pinecone, Supabase, OpenRemote, Hugging Face, GitHub, n8n.
 Projects:
-- Factory Floor RAG: Industrial Machine Manual Diagnostics (2026): Per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) with Groq Vision OCR and Llama 3.3 for scanned manuals, tenant-isolated via OpenRemote.
-- ScaleMate AI: Multi-Agent Business Intelligence Platform (2026): SuperAgent orchestrator across 5 sub-agents with Meeting Intelligence (Groq Whisper, PyAnnote) and GA4/Shopify/Meta Ads integration.
+- Factory Floor RAG: Industrial Machine Manual Diagnostics (July 2026): Per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) with vision-based OCR and Llama 3.3 for scanned manuals, tenant-isolated via OpenRemote.
+- AIVAgrowth: Multi-Agent Business Growth Platform (August 2026): 10+ agents behind a LangGraph SuperAgent gateway with a 3-layer access cache, permission gate, and MCP server; includes a hybrid RAG Knowledge Agent (Pinecone + BM25 with Reciprocal Rank Fusion), a multilingual Voice Agent (Twilio), a Performance Marketing agent (GA4, Shopify, Meta Ads) with an Autopilot mode, an Email Marketing agent, a Poster agent, and an n8n lead enrichment and scoring pipeline.
 - Multi-Agent Telemetry & Diagnostics Platform (VizBot) (2026): LangGraph gateway router unifying Live, Analysis, Anomaly, and Report agents with LSTM/Autoencoder anomaly models for coldroom, tank, and smoke-alarm diagnostics.
 - The Foreman: Unified Industrial AI (April 2026): LSTM & LangGraph system for refinery oversight.
 - Smoke Incident System (April 2026): Autonomous safety platform with FastAPI and LangGraph.
 - AI Industrial IoT Monitoring (February 2026): Anomaly detection with n8n and React.
 - AbstractIQ Research Assistant (March 2026): Advanced RAG system for document search.
-- Precise Garments Measurement (July 2025): Flutter app using Computer Vision.
+- MeasureMate: Garment Size Measurement Application (July 2025, BS Final Year Project): Flutter app using real-time image processing and Python edge detection.
 - AI Code Fixer and Explainer (August 2025): Full-stack tool using Gemini 2.5 Pro to debug and explain code.
 - Image-Caption Generator (January 2025): CNN-LSTM (VGG16 + LSTM) captioning model trained on Flickr8k.
 Contact:

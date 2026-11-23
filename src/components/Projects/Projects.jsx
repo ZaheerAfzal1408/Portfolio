@@ -4,23 +4,23 @@ import './Projects.css';
 
 const projectsData = [
   {
-    title: "ScaleMate AI: Multi-Agent Business Intelligence Platform",
+    title: "AIVAgrowth: Multi-Agent Business Growth Platform",
     date: "August 2026",
-    description: "Executive SuperAgent orchestrator (FastAPI, intent-classification state graph) that routes queries across specialized sub-agents and integrates their outputs into a single response. Integrates GA4, Shopify, and Meta Ads, a Groq Whisper + PyAnnote Meeting Intelligence agent, and a hot-reloadable skill registry that cut LLM token usage per ingestion by ~80%.",
-    tags: ["LangGraph", "RAG", "Multi-Agent System", "FastAPI", "Pinecone"],
-    agents: ["Growth", "Marketing", "Leads", "Meeting", "Knowledge"],
+    description: "Multi-tenant platform of 10+ AI agents (Next.js, Prisma, FastAPI, MongoDB) behind a LangGraph SuperAgent gateway with rule-based intent classification, a 3-layer access cache, a permission gate, and counter-questioning for vague queries. Agent outputs are synthesized into one Groq-generated answer, and tools are exposed to LLM assistants through an MCP server with per-tenant access and rate limits. Includes a hybrid RAG Knowledge Agent (Pinecone dense + BM25 with Reciprocal Rank Fusion, FlashRank), a real-time multilingual Voice Agent (Twilio), and a Performance Marketing agent (GA4, Shopify, Meta Ads) with profit/forecast engines, an Autopilot mode, and a 72-hour closed-loop scheduler.",
+    tags: ["LangGraph", "MCP", "RAG", "FastAPI", "Next.js", "Pinecone"],
+    agents: ["Knowledge (RAG)", "Voice", "Performance Marketing", "Email Marketing", "Poster", "Lead Scoring", "Proposal"],
   },
   {
     title: "Multi-Agent Telemetry & Diagnostics Platform (VizBot)",
     date: "June 2026",
-    description: "Architected a LangGraph gateway router (rule-based + LLM intent classification, session-scoped context caching) unifying diagnostic agents as FastAPI sub-applications over a PostgreSQL backend. Built LSTM and Autoencoder anomaly models for coldroom, tank, and smoke-alarm diagnostics, plus NL-to-SQL domain agents sharing a centralized skill-loader and scheduled PDF/Excel reporting.",
+    description: "Architected a LangGraph gateway router (rule-based + LLM intent classification, session-scoped context caching) unifying Live, Analysis, Anomaly, and Report agents through FastAPI over an OpenRemote/PostgreSQL backend. Built LSTM and Autoencoder anomaly models for coldroom, tank, and smoke-alarm diagnostics, plus four NL-to-SQL domain agents (Executive, Energy, Maintenance, Production) with a centralized skill loader and automated PDF/Excel reporting via SMTP.",
     tags: ["LangGraph", "LSTM", "Autoencoder", "FastAPI", "PostgreSQL"],
     agents: ["Live", "Analysis", "Anomaly", "Report"],
   },
   {
     title: "Factory Floor RAG: Industrial Machine Manual Diagnostics",
     date: "July 2026",
-    description: "Built a per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) enabling technicians to query maintenance procedures and fault diagnostics in natural language across multiple pieces of equipment. Implemented adaptive Groq Vision OCR for scanned manual pages and automated maintenance checklist/safety-warning extraction using Llama 3.3, with OpenRemote tenant-isolated equipment access.",
+    description: "Built a per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) enabling technicians to query maintenance procedures and fault diagnostics in natural language across multiple pieces of equipment. Implemented vision-based OCR for scanned manual pages and automated maintenance checklist/safety-warning extraction using Llama 3.3, with OpenRemote tenant-isolated equipment access.",
     tags: ["RAG", "Pinecone", "Hybrid Search", "FlashRank", "OCR"],
   },
   {
@@ -52,9 +52,9 @@ const projectsData = [
     github: "https://github.com/ZaheerAfzal1408/AbstractIQ_RAG_Agent"
   },
   {
-    title: "Precise Garments Measurement",
+    title: "MeasureMate: Garment Size Measurement Application",
     date: "July 2025",
-    description: "Flutter application using real-time image processing to measure garment sizes precisely. Integrated Python for automated edge detection and labeling.",
+    description: "BS Final Year Project. Flutter application using real-time image processing to measure finished garment dimensions for denim jeans and sweatshirts, with Python for automated edge detection, labeling, and accuracy comparison.",
     tags: ["Flutter", "Python", "Computer Vision"],
     github: "https://github.com/ZaheerAfzal1408/Measurment-main"
   },

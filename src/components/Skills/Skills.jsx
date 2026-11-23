@@ -17,8 +17,8 @@ const Skills = () => {
               </div>
               <ul className="skill-list">
                 <li>Python Programming</li>
-                <li>FastAPI</li>
-                <li>React / Vite</li>
+                <li>FastAPI & REST APIs</li>
+                <li>React JS</li>
                 <li>Flutter</li>
               </ul>
             </div>
@@ -32,8 +32,9 @@ const Skills = () => {
                 <li>Computer Vision (CNNs)</li>
                 <li>LSTM Autoencoders</li>
                 <li>LangGraph (Multi-Agent Systems)</li>
+                <li>LangChain & Groq LLMs</li>
                 <li>NLP & RAG Systems</li>
-                <li>OpenAI APIs & Prompt Engineering</li>
+                <li>Prompt Engineering</li>
               </ul>
             </div>
           </div>
@@ -47,6 +48,7 @@ const Skills = () => {
               <ul className="skill-list">
                 <li>Pinecone (Vector DB)</li>
                 <li>PostgreSQL</li>
+                <li>MongoDB</li>
                 <li>Supabase</li>
               </ul>
             </div>
@@ -59,7 +61,8 @@ const Skills = () => {
               <ul className="skill-list">
                 <li>n8n (Workflow Automation)</li>
                 <li>IoT Sensor Data Processing</li>
-                <li>HuggingFace</li>
+                <li>OpenRemote</li>
+                <li>Hugging Face</li>
                 <li>GitHub</li>
               </ul>
             </div>

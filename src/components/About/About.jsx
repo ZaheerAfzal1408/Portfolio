@@ -11,11 +11,10 @@ const About = () => {
         <div className="about-content">
           <div className="about-text glass-panel">
             <p>
-              I am an AI Engineer specializing in multi-agent systems (LangGraph), RAG systems, and
-              LSTM/Autoencoder anomaly detection. I build real-time IoT telemetry, diagnostics, and
-              natural-language business intelligence platforms for safety-critical industrial
-              environments  from Pinecone-backed retrieval pipelines to LLM-orchestrated agent
-              networks running in production.
+              I am an AI Engineer focused on multi-agent systems, RAG, and LLM applications. I build
+              intelligent agents, real-time IoT diagnostics, anomaly detection systems, and
+              LangGraph-orchestrated business intelligence platforms for e-commerce growth and
+              marketing optimization.
             </p>
           </div>
           
@@ -28,24 +27,26 @@ const About = () => {
               </div>
               <div className="timeline">
                 <div className="timeline-item">
-                  <h4>AI Engineer Intern</h4>
+                  <h4>AI Engineer</h4>
                   <h5>Visibility Bots, Faisalabad</h5>
-                  <span className="date">April 2026 – Present</span>
+                  <span className="date">March 2026 – Present</span>
+                  <span className="date">Intern (Mar – Aug 2026) → AI Engineer (Aug 2026 – Present)</span>
                   <ul className="timeline-highlights">
                     <li>
                       <strong>Factory Floor RAG:</strong> Built a per-machine isolated RAG system
                       (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) for
-                      natural-language equipment diagnostics, with Groq Vision OCR for scanned manuals.
+                      natural-language equipment diagnostics, with vision-based OCR for scanned manuals.
                     </li>
                     <li>
-                      <strong>VizBot:</strong> Architected a LangGraph multi-agent gateway (Live,
-                      Analysis, Anomaly, Report) with LSTM/Autoencoder anomaly detection over a
-                      FastAPI + PostgreSQL backend, plus scheduled PDF/Excel reporting.
+                      <strong>VizBot:</strong> Architected a LangGraph gateway router (Live,
+                      Analysis, Anomaly, Report agents) with LSTM/Autoencoder anomaly detection over a
+                      FastAPI + OpenRemote/PostgreSQL backend, plus automated PDF/Excel reporting.
                     </li>
                     <li>
-                      <strong>ScaleMate AI:</strong> Built a SuperAgent orchestrator routing across
-                      5 specialized sub-agents (Growth, Marketing, Leads, Meeting, Knowledge),
-                      cutting LLM token usage ~80% via a hot-reloadable skill registry.
+                      <strong>AIVAgrowth:</strong> Architected a multi-tenant platform of 10+ AI agents
+                      (Next.js, Prisma, FastAPI, MongoDB) behind a LangGraph SuperAgent
+                      gateway, exposed to LLM assistants through an MCP server with per-tenant access
+                      and rate limits.
                     </li>
                   </ul>
                 </div>
