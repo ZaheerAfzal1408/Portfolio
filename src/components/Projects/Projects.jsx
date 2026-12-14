@@ -6,22 +6,64 @@ const projectsData = [
   {
     title: "AIVAgrowth: Multi-Agent Business Growth Platform",
     date: "August 2026",
-    description: "Multi-tenant platform of 10+ AI agents (Next.js, Prisma, FastAPI, MongoDB) behind a LangGraph SuperAgent gateway with rule-based intent classification, a 3-layer access cache, a permission gate, and counter-questioning for vague queries. Agent outputs are synthesized into one Groq-generated answer, and tools are exposed to LLM assistants through an MCP server with per-tenant access and rate limits. Includes a hybrid RAG Knowledge Agent (Pinecone dense + BM25 with Reciprocal Rank Fusion, FlashRank), a real-time multilingual Voice Agent (Twilio), and a Performance Marketing agent (GA4, Shopify, Meta Ads) with profit/forecast engines, an Autopilot mode, and a 72-hour closed-loop scheduler.",
-    tags: ["LangGraph", "MCP", "RAG", "FastAPI", "Next.js", "Pinecone"],
-    agents: ["Knowledge (RAG)", "Voice", "Performance Marketing", "Email Marketing", "Poster", "Lead Scoring", "Proposal"],
+    description: "A multi-tenant growth platform where AI agents find leads, run campaigns, answer customers and report on growth. A LangGraph SuperAgent routes each request to the right agent, asks a follow-up when it is unclear, and returns one answer.",
+    tags: ["LangGraph", "MCP", "RAG", "FastAPI", "Next.js", "MongoDB", "Pinecone"],
+    featured: true,
+    areas: [
+      {
+        title: "Sales",
+        features: ["Lead generation", "Lead enrichment and scoring", "Qualification pipeline", "Proposals", "Booking pages"],
+      },
+      {
+        title: "Marketing",
+        features: ["Email marketing", "WhatsApp marketing", "Social content and campaigns", "Meta and Google Ads", "Competitor research", "Website traffic analytics"],
+      },
+      {
+        title: "Customer support",
+        features: ["AI voice agent for calls", "Inbox for WhatsApp, Instagram and Messenger", "Answers from company knowledge"],
+      },
+      {
+        title: "Leadership",
+        features: ["Executive dashboard", "Growth reports", "Meeting notes and action items"],
+      },
+    ],
+    points: [
+      "Hybrid RAG with dense and BM25 retrieval, rank fusion and FlashRank reranking.",
+      "MCP servers that let LLM assistants use platform tools, with key-based access and rate limits.",
+    ],
   },
   {
     title: "Multi-Agent Telemetry & Diagnostics Platform (VizBot)",
     date: "June 2026",
-    description: "Architected a LangGraph gateway router (rule-based + LLM intent classification, session-scoped context caching) unifying Live, Analysis, Anomaly, and Report agents through FastAPI over an OpenRemote/PostgreSQL backend. Built LSTM and Autoencoder anomaly models for coldroom, tank, and smoke-alarm diagnostics, plus four NL-to-SQL domain agents (Executive, Energy, Maintenance, Production) with a centralized skill loader and automated PDF/Excel reporting via SMTP.",
-    tags: ["LangGraph", "LSTM", "Autoencoder", "FastAPI", "PostgreSQL"],
-    agents: ["Live", "Analysis", "Anomaly", "Report"],
+    description: "Ask questions about an industrial site in English or Roman Urdu. A LangGraph gateway finds the equipment you mean, asks back when a question is unclear, and routes it to live, analysis, anomaly or report agents.",
+    tags: ["LangGraph", "Knowledge Graph", "LSTM", "Autoencoder", "FastAPI", "PostgreSQL", "React"],
+    featured: true,
+    areas: [
+      {
+        title: "Live monitoring",
+        features: ["Current sensor readings", "Storage tank alarms", "Smoke alarm status", "Energy, flow meters and batteries", "Production by shift"],
+      },
+      {
+        title: "Analysis",
+        features: ["Trends and charts over any period", "Plant-wide questions", "Tank filling and draining", "Cooling cycles"],
+      },
+      {
+        title: "Diagnostics",
+        features: ["LSTM and Autoencoder anomaly detection", "Fire incident checks", "Assets, limits and faults in a knowledge graph", "Learning from engineer feedback, with review"],
+      },
+      {
+        title: "Reports",
+        features: ["PDF and Excel reports", "Daily, weekly and monthly schedules", "Email delivery"],
+      },
+    ],
   },
   {
     title: "Factory Floor RAG: Industrial Machine Manual Diagnostics",
     date: "July 2026",
-    description: "Built a per-machine isolated RAG system (Pinecone namespaces, hybrid BM25 + dense retrieval, FlashRank reranking) enabling technicians to query maintenance procedures and fault diagnostics in natural language across multiple pieces of equipment. Implemented vision-based OCR for scanned manual pages and automated maintenance checklist/safety-warning extraction using Llama 3.3, with OpenRemote tenant-isolated equipment access.",
+    description: "Technicians ask machine manuals about maintenance and faults. Each machine has its own isolated index, with OCR for scanned pages.",
     tags: ["RAG", "Pinecone", "Hybrid Search", "FlashRank", "OCR"],
+    featured: true,
+    flow: ["Scanned manual", "Vision OCR", "Per-machine Pinecone namespace", "BM25 and dense retrieval", "FlashRank reranking", "Grounded answer"],
   },
   {
     title: "The Foreman: Unified Industrial AI",
@@ -73,55 +115,103 @@ const projectsData = [
   }
 ];
 
+const ProjectCard = ({ project }) => (
+  <div className={project.featured ? 'project-card featured glass-panel' : 'project-card glass-panel'}>
+    <div className="project-content">
+      <div className="project-head">
+        <div>
+          <span className="project-date">{project.date}</span>
+          <h3 className="project-title">{project.title}</h3>
+        </div>
+        <p className="project-desc">{project.description}</p>
+      </div>
+
+      {project.areas && (
+        <div className="project-areas">
+          {project.areas.map((area) => (
+            <div className="project-area" key={area.title}>
+              <h4>{area.title}</h4>
+              <ul>
+                {area.features.map((feature) => (
+                  <li key={feature}>{feature}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {project.flow && (
+        <ol className="project-flow" aria-label="How it works">
+          {project.flow.map((step) => (
+            <li key={step}>{step}</li>
+          ))}
+        </ol>
+      )}
+
+      {project.points && (
+        <ul className="project-points">
+          {project.points.map((point) => (
+            <li key={point}>{point}</li>
+          ))}
+        </ul>
+      )}
+
+      {project.agents && (
+        <div className="project-agents">
+          <span className="agents-label">Agents</span>
+          <div className="agent-badges">
+            {project.agents.map((agent) => (
+              <span className="agent-badge" key={agent}>
+                <Bot size={12} />
+                {agent}
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <div className="project-tags">
+        {project.tags.map((tag) => (
+          <span className="tag" key={tag}>{tag}</span>
+        ))}
+      </div>
+    </div>
+    {(project.github || project.live) && (
+      <div className="project-actions">
+        {project.github && (
+          <a href={project.github} target="_blank" rel="noreferrer" className="icon-link" aria-label="Source Code">
+            <Code size={18} />
+            Source on GitHub
+          </a>
+        )}
+        {project.live && (
+          <a href={project.live} target="_blank" rel="noreferrer" className="icon-link" aria-label="Live Demo">
+            <ExternalLink size={18} />
+            Live demo
+          </a>
+        )}
+      </div>
+    )}
+  </div>
+);
+
 const Projects = () => {
   return (
     <section className="projects section-padding" id="projects">
       <div className="container">
         <h2 className="section-title">Featured Projects</h2>
-        
+
+        <div className="featured-list">
+          {projectsData.filter((project) => project.featured).map((project) => (
+            <ProjectCard project={project} key={project.title} />
+          ))}
+        </div>
+
+        <h3 className="more-title">More work</h3>
         <div className="projects-grid">
-          {projectsData.map((project, index) => (
-            <div className="project-card glass-panel" key={index}>
-              <div className="project-content">
-                <span className="project-date">{project.date}</span>
-                <h3 className="project-title">{project.title}</h3>
-                <p className="project-desc">{project.description}</p>
-
-                {project.agents && (
-                  <div className="project-agents">
-                    <span className="agents-label">Agents</span>
-                    <div className="agent-badges">
-                      {project.agents.map((agent, agentIndex) => (
-                        <span className="agent-badge" key={agentIndex}>
-                          <Bot size={12} />
-                          {agent}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                )}
-
-                <div className="project-tags">
-                  {project.tags.map((tag, tagIndex) => (
-                    <span className="tag" key={tagIndex}>{tag}</span>
-                  ))}
-                </div>
-              </div>
-              {(project.github || project.live) && (
-                <div className="project-actions">
-                  {project.github && (
-                    <a href={project.github} target="_blank" rel="noreferrer" className="icon-link" aria-label="Source Code">
-                      <Code size={20} />
-                    </a>
-                  )}
-                  {project.live && (
-                    <a href={project.live} target="_blank" rel="noreferrer" className="icon-link" aria-label="Live Demo">
-                      <ExternalLink size={20} />
-                    </a>
-                  )}
-                </div>
-              )}
-            </div>
+          {projectsData.filter((project) => !project.featured).map((project) => (
+            <ProjectCard project={project} key={project.title} />
           ))}
         </div>
       </div>

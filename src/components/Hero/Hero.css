@@ -70,10 +70,56 @@
   to { width: 100%; }
 }
 
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 0.6rem;
+  padding: 0.4rem 1rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background: var(--surface-color);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.badge-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.18);
+}
+
+.hero-pitch {
+  max-width: 520px;
+  margin-bottom: 1.25rem;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.hero-focus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  list-style: none;
+  margin-bottom: 1.75rem;
+}
+
+.hero-focus li {
+  padding: 0.35rem 0.9rem;
+  border: 1px solid rgba(59, 130, 246, 0.45);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
 .hero-cta {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
-  margin-bottom: 4rem;
+  margin-bottom: 2rem;
 }
 
 .btn {
@@ -205,4 +251,18 @@
   .hero {
     padding-top: 120px;
   }
+}
+
+.hero-greeting, .hero-name { font-size: 3.5rem; }
+.hero-role { font-size: 2rem; margin-bottom: 1.25rem; }
+.btn-secondary { border-color: var(--border-color); }
+
+@media (max-width: 992px) {
+  .hero-badge { align-self: center; }
+  .hero-focus { justify-content: center; }
+}
+
+@media (max-width: 768px) {
+  .hero-greeting, .hero-name { font-size: 2.2rem; }
+  .hero-role { font-size: 1.6rem; }
 }

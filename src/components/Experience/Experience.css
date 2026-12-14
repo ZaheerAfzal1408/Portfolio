@@ -1,0 +1,58 @@
+.section-lead {
+  margin: -2.5rem 0 3rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.role {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 2rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.role-period {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.role h3 {
+  font-size: 1.5rem;
+}
+
+.role-company {
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+.role-points {
+  margin: 1rem 0 1.25rem 1.1rem;
+  color: var(--text-secondary);
+}
+
+.role-points li::marker {
+  color: var(--accent-color);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.chips li {
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.1);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .role {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}

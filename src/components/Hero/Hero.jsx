@@ -8,18 +8,36 @@ const Hero = () => {
     <section className="hero" id="home">
       <div className="container hero-content animate-fade-in">
         <div className="hero-text-content">
+          <span className="hero-badge">
+            <span className="badge-dot" />
+            Open to AI Engineer opportunities
+          </span>
           <h1 className="hero-greeting">Hi, I'm</h1>
           <h1 className="hero-name">
             <span className="gradient-text animated-name">Zaheer Afzal</span>
           </h1>
           <h1 className="hero-role">AI Engineer</h1>
+
+          <p className="hero-pitch">
+            I build multi-agent systems and RAG applications that turn industrial data and
+            business data into clear answers.
+          </p>
+          <ul className="hero-focus">
+            <li>Multi-Agent Systems</li>
+            <li>RAG</li>
+            <li>LLM Applications</li>
+            <li>Anomaly Detection</li>
+          </ul>
           
           <div className="hero-cta">
-            <a href="#contact" className="btn btn-primary">
-              Contact
-            </a>
-            <a href="/Zaheer_Afzal_CV.pdf" download className="btn btn-secondary">
+            <a href="/Zaheer_Afzal_CV.pdf" download className="btn btn-primary">
               Resume <Download size={18} />
+            </a>
+            <a href="#projects" className="btn btn-secondary">
+              View projects
+            </a>
+            <a href="#contact" className="btn btn-secondary">
+              Contact
             </a>
           </div>
 
